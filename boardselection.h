@@ -6,6 +6,7 @@
 
 #include <QDialog>
 #include <QGridLayout>
+#include <QHash>
 #include <QScrollArea>
 
 #include "./boarddialog.h"
