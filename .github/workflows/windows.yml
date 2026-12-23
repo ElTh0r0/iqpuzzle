@@ -13,7 +13,7 @@ jobs:
       BUILD: 'msvc2022_64'
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
     
     - name: Install Qt
       uses: jurplel/install-qt-action@v4
@@ -71,7 +71,7 @@ jobs:
       BUILD: 'mingw1310_64'
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
 
     - name: Install Qt
       uses: jurplel/install-qt-action@v4
